@@ -17,3 +17,35 @@ $ sudo gem install compass
 ```
 $ compass -v
 ```
+
+4. Install node.js
+```
+$ brew install node
+```
+
+5. Install the npm (node packages manager)
+```
+curl hhtps://npmjs.org/install.sh | sh
+```
+
+6. Install Grunt
+```
+$ npm install -g grunt-cli
+```
+
+8. Go to your `<dev-path>` (choose one)
+```
+$ cd <dev-path>
+```
+
+9. Install the packages required by grunt (this can take some minutes)
+```
+$ npm install
+```
+
+10. Run grunt
+```
+$ grunt
+```
+
+11. If you see the following message: `Running watch task` it meas that you are ready to go. If not, check again. 
