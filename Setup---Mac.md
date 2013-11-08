@@ -10,6 +10,10 @@ $ ruby -v
 3. Install compass: 
 ```
 $ sudo gem update --system
+```
+```
 $ sudo gem install compass
+```
+```
 $ compass -v
 ```
