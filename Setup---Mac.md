@@ -33,7 +33,7 @@ curl hhtps://npmjs.org/install.sh | sh
 $ npm install -g grunt-cli
 ```
 
-8. Go to your `<dev-path>` (choose one)
+8. Go to your `<dev-path>` (where you downloaded the code)
 ```
 $ cd <dev-path>
 ```
