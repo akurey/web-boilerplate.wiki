@@ -14,6 +14,8 @@ $ compass -v
 ```
 
 3. Install node.js
+
 3.1 [http://chocolatey.org/](http://chocolatey.org/)
+
 3.2 [http://chocolatey.org/packages/nodejs.install](http://chocolatey.org/packages/nodejs.install)
 
