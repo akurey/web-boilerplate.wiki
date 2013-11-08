@@ -6,3 +6,10 @@ To set up the development environment on your Mac follow these steps:
 ```
 $ ruby -v
 ```
+
+3. Install compass: 
+```
+$ sudo gem update --system
+$ sudo gem install compass
+$ compass -v
+```
