@@ -4,7 +4,7 @@ To set up the development environment on your windows pc follow these steps:
 
 2. Install compass: 
 ```
-$gem update --system
+$ gem update --system
 ```
 ```
 $ gem install compass
