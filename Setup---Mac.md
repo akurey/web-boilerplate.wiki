@@ -25,7 +25,7 @@ $ brew install node
 
 5. Install the npm (node packages manager)
 ```
-curl hhtps://npmjs.org/install.sh | sh
+curl https://npmjs.org/install.sh | sh
 ```
 
 6. Install Grunt
