@@ -1,6 +1,8 @@
 To set up the development environment on your windows pc follow these steps: 
 
-1. Install ruby. See RubyInstaller: [https://www.ruby-lang.org/en/downloads/](https://www.ruby-lang.org/en/downloads/)
+1. Install ruby. See RubyInstaller: [https://www.ruby-lang.org/en/downloads/](https://www.ruby-lang.org/en/downloads/). 
+
+2. Install the Ruby DevKit from http://rubyinstaller.org/downloads/ and follow the instructions on the Quick Start section on https://github.com/oneclick/rubyinstaller/wiki/Development-Kit 
 
 2. Install compass: 
 ```
@@ -13,11 +15,9 @@ $ gem install compass
 $ compass -v
 ```
 
-3. Install node.js
-  1. [http://chocolatey.org/](http://chocolatey.org/)
-  2. [http://chocolatey.org/packages/nodejs.install](http://chocolatey.org/packages/nodejs.install)
+3. Download and install NodeJs from the following URL http://nodejs.org/download/
 
-4. Install Grunt
+4. Open a command prompt console, go the NodeJS\bin folder and install Grunt with the following command
 ```
 $ npm install -g grunt-cli
 ```
