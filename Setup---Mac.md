@@ -1,6 +1,6 @@
 To set up the development environment on your Mac follow these steps: 
 
-1. Install the Xcode Command Line Tools (this will install brew, git, ruby and others). Step by step guide [here](http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/)
+1. Install the Xcode Command Line Tools (this will install brew, git, ruby and others). Step by step guide [here](http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/). If you are using Mavericks OS, you can follow [this instructions](http://www.computersnyou.com/2025/2013/06/install-command-line-tools-in-osx-10-9-mavericks-how-to/)
 
 2. Check that you already have ruby installed: 
 ```
