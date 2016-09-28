@@ -28,9 +28,9 @@ $ brew install node
 curl https://npmjs.org/install.sh | sh
 ```
 
-6. Install Grunt
+6. Install Gulp
 ```
-$ npm install -g grunt-cli
+$ npm install --save gulp-install
 ```
 
 8. Go to your `<dev-path>` (where you downloaded the code)
@@ -38,14 +38,18 @@ $ npm install -g grunt-cli
 $ cd <dev-path>
 ```
 
-9. Install the packages required by grunt (this can take some minutes)
+9. Install the packages required by gulp (this can take some minutes)
 ```
 $ npm install
 ```
 
-10. Run grunt
+10. Run gulp for development
 ```
-$ grunt
+$ gulp serve
 ```
 
-11. If you see the following message: `Running watch task` it meas that you are ready to go. If not, check again. 
+11. Create the production version
+
+```
+$ gulp
+```
