@@ -35,7 +35,8 @@ curl https://npmjs.org/install.sh | sh
 ```
 $ npm install --save gulp-install
 
-(For El Capitan): $ npm install --global gulp-cli
+(For El Capitan):
+$ npm install --global gulp-cli
 ```
 
 8. Go to your `<dev-path>` (where you downloaded the code)
