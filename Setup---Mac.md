@@ -10,14 +10,12 @@ $ ruby -v
 3. Install compass: 
 ```
 $ sudo gem update --system
-```
-```
+
 $ sudo gem install compass
 
 (For El Capitan):
 $ sudo gem install -n /usr/local/bin compass
-```
-```
+
 $ compass -v
 ```
 
